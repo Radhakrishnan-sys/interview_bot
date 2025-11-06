@@ -57,3 +57,8 @@ tmp/
 # OS files
 Thumbs.db
 .DS_Store
+
+backend/test.py
+backend/tts_test.py
+.env
+config/*.py
