@@ -61,4 +61,6 @@ Thumbs.db
 backend/test.py
 backend/tts_test.py
 .env
-config/*.py
+config/*.pybackend/test.py
+backend/tts_test.py
+.env
